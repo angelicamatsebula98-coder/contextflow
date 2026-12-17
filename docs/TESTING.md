@@ -196,15 +196,15 @@ This is the path a judge takes. Do not test while signed in as the app owner.
 | Source complete | ✅ |
 | Installable manifest shape | ✅ (unit-tested shape; not CLI-validated end-to-end) |
 | Handler paths relative to `src/` | ✅ (unit-tested against exports) |
-| Lint / tests / build | ✅ |
+| Lint / tests / build | ✅ 40/40 tests, clean build |
 | Local UI preview | ✅ |
-| `forge lint` clean | ❌ not run against a registered app |
-| Forge deploy / install | ❌ not performed |
-| Production deployment + sharing link | ❌ not produced |
-| Public privacy/support/judge pages | ❌ drafted, not published |
+| `forge lint` clean | ✅ |
+| Forge deploy / install | ✅ production v2.8.0, installed on Jira + Confluence |
+| Production deployment + sharing link | ⏳ deployed; sharing link pending |
+| Public privacy/support/judge/terms pages | ✅ live at `angelicamatsebula98-coder.github.io/contextflow/` |
 | Demo video and gallery | ❌ not recorded |
-| Live Jira API | ❌ not tested |
-| Live Confluence API | ❌ not tested |
-| Live Rovo conversation | ❌ not tested |
+| Live Jira API | ✅ real `CLSD` data, all seven tabs |
+| Live Confluence API | ✅ keyword search returned 12 real pages; pin persisted |
+| Live Rovo conversation | ✅ ContextFlow Analyst answered with real issue keys (17 Dec 2026) |
 | Screen-reader audit | ❌ not performed |
-| Marketplace listing | ❌ not prepared |
+| Marketplace listing | ❌ not pursued (competition distribution via sharing link) |

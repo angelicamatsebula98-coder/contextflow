@@ -2,7 +2,7 @@
 
 This is the short, prioritized path from “working repository” to “submitted entry”. The detailed rules and judging map are in [CODEGEIST.md](CODEGEIST.md). Distribution specifics are in [DISTRIBUTION.md](DISTRIBUTION.md).
 
-> **Current state:** the app is implemented, linted, tested (40/40), built, exercised in a local preview, **registered**, **lint-clean**, **deployed to production** (12 Dec 2026 v2; redeployed 15 Dec 2026 as v2.7.0 after resolver-import and JSM project-context fixes), and **installed on Jira + Confluence** on the demo site `one-atlas-ozmc.atlassian.net` (app id `ari:cloud:ecosystem::app/0782ac2a-5337-4d5f-9592-17d4c38e6deb`). Live testing has started on a real Jira project. Still outstanding: confirming the live dashboard, Rovo agent testing, Developer Console **Sharing**, public support/privacy URLs, the installation link, video, screenshots, and the Devpost submission.
+> **Current state (17 Dec 2026):** the app is implemented, lint-clean, tested (40/40), built, **deployed to production v2.8.0**, and installed on Jira + Confluence at `one-atlas-ozmc.atlassian.net` (app id `ari:cloud:ecosystem::app/0782ac2a-5337-4d5f-9592-17d4c38e6deb`). Live checks passed on the real `CLSD` project: all seven tabs loaded with real data, Confluence search returned 12 real results, pinning to `CLSD-1` persisted in Forge storage, and **ContextFlow Analyst answered a grounded Rovo Chat question with real issue keys**. Public pages are live at `https://angelicamatsebula98-coder.github.io/contextflow/`. Still outstanding: Developer Console **Sharing** install link, demo video, screenshots, and the Devpost submission.
 
 ## Definition of done
 
@@ -12,9 +12,9 @@ The submission is ready only when all of these are true:
 - [ ] Developer Console → Distribution → **Sharing** is enabled (not “Sharing within organization”).
 - [ ] The app is free/unlicensed and **not** submitted for Marketplace listing.
 - [ ] The installation link works in a **private window** with a **non-owner** Atlassian account.
-- [ ] The app installs on **Jira and Confluence** (installed on the demo site via CLI; live UI not yet exercised); the Context tab can search real pages.
-- [ ] The Rovo agent is enabled and answers a grounded question, **or** the bonus is not claimed.
-- [ ] Public **privacy policy**, **support**, and **judge guide** URLs load while signed out.
+- [x] The app installs on **Jira and Confluence** (live UI exercised on `CLSD`); the Context tab searched real Confluence pages and pinning persisted.
+- [x] The Rovo agent is enabled and answered a grounded question on `one-atlas-ozmc.atlassian.net` (17 Dec 2026). Best Rovo Agents bonus may be claimed.
+- [x] Public **privacy policy**, **support**, **judge guide**, and **terms** URLs load while signed out.
 - [ ] A **public YouTube** demo under **5:00** shows the app working end to end.
 - [ ] Devpost has the category, bonus, video, description, technology answer, install link, and judge instructions.
 - [ ] The submission is saved and confirmed before **22 December 2026, 12:00 pm PT**.
@@ -94,7 +94,7 @@ Detailed hosting steps: [docs/site/README.md](site/README.md).
 - [ ] Release risk and forecast show estimates and the “not a commitment” note.
 - [ ] Reports generate, copy, and download with source/scope/limitations.
 - [ ] Assistant answers cite real issue keys/page titles.
-- [ ] Rovo agent appears in **Chat → Browse Agents**, is enabled, and calls an action.
+- [x] Rovo agent appears in **Chat → Browse Agents**, is enabled, and answered a grounded question (17 Dec 2026).
 - [ ] `forge logs` shows no repeated errors during the smoke test.
 
 If any check fails, fix it before recording the video. A broken install link is an automatic loss on functionality.

@@ -74,7 +74,7 @@ export default function About({ isDemo }) {
             <li><strong>Missing fields weaken estimates.</strong> Due-date, assignee and story-point coverage are shown so you can judge confidence.</li>
             <li><strong>Blocker detection is signal-based.</strong> A blocker is only detected when Jira contains a status, label, flag or link. Verbal blockers are invisible.</li>
             <li><strong>Confluence matching is keyword search.</strong> It is not semantic search and does not summarise page bodies.</li>
-            <li><strong>Rovo is a manifest integration.</strong> The agent and actions are defined and call the same services, but this build does not include a live Rovo conversation test.</li>
+            <li><strong>Rovo agent is live.</strong> ContextFlow Analyst was tested in Rovo Chat and answered with real Jira evidence under the permissions of the signed-in user.</li>
             <li><strong>Demo data is synthetic.</strong> When demo mode is on, a fixed synthetic workspace is used and every relevant surface is labelled.</li>
           </ul>
         </Panel>
@@ -104,7 +104,7 @@ export default function About({ isDemo }) {
             <li><Icon name="check" size={15} /><div>Installable project-page app with resolver backend.</div></li>
             <li><Icon name="check" size={15} /><div>Setup and test instructions in the repository README.</div></li>
             <li><Icon name="check" size={15} /><div>Loading, empty, error and permission-denied states.</div></li>
-            <li><Icon name="check" size={15} /><div>Rovo agent/action bonus integration declared in the manifest.</div></li>
+            <li><Icon name="check" size={15} /><div>Rovo agent/action bonus integration tested live in Rovo Chat.</div></li>
             <li><Icon name="check" size={15} /><div>Demo video and live install link must be produced by the entrant before submission.</div></li>
           </ul>
         </Panel>

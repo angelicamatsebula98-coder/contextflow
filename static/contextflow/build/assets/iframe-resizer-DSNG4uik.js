@@ -1,4 +1,4 @@
-import{r as e}from"./index-CM_6y6-8.js";var t=e(((e,t)=>{var n;console.info(`
+import{r as e}from"./index-wzg0bxWg.js";var t=e(((e,t)=>{var n;console.info(`
 IFRAME-RESIZER
 
 Iframe-Resizer 5 is now available via the following two packages:
