@@ -1,0 +1,44 @@
+{
+  "name": "contextflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ContextFlow — evidence-based project intelligence for Jira and Confluence (Codegeist 2026)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "forge:lint": "forge lint",
+    "verify": "npm run lint && npm run test && npm run build",
+    "deploy": "npm run verify && forge deploy",
+    "install-app": "forge install",
+    "tunnel": "forge tunnel",
+    "zip": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/make-zip.ps1"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/kvs": "^2.1.4",
+    "@forge/resolver": "^2.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@forge/cli": "^16.1.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.5.0",
+    "vite": "^8.4.1",
+    "vitest": "^4.0.0",
+    "yaml": "^2.9.1"
+  }
+}

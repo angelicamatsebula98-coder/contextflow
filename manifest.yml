@@ -1,0 +1,116 @@
+modules:
+  jira:projectPage:
+    - key: contextflow-project-page
+      resource: main
+      resolver:
+        function: resolver
+      title: ContextFlow
+  action:
+    - key: cf-project-snapshot
+      name: Get ContextFlow project snapshot
+      function: rovoProjectSnapshot
+      actionVerb: GET
+      description: Returns verified Jira counts, a transparent project health
+        estimate, top blockers, overdue issues and release risk for one Jira
+        project. Use this before answering questions about project status,
+        blockers or delivery risk.
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: The Jira project key to analyse, for example ORBIT.
+    - key: cf-search-documents
+      name: Search project documentation
+      function: rovoSearchDocuments
+      actionVerb: GET
+      description: Searches Confluence pages and blog posts visible to the current
+        user and returns titles, spaces and plain-text excerpts. Use this for
+        questions about requirements, decisions or project documentation.
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: The project key used to focus the documentation search.
+        query:
+          title: Search terms
+          type: string
+          required: true
+          description: Keywords or a natural-language phrase, for example SSO requirements
+            or release checklist.
+    - key: cf-release-risk
+      name: Assess release readiness
+      function: rovoReleaseRisk
+      actionVerb: GET
+      description: Assesses release readiness from Jira data, including incomplete
+        work, overdue issues, unresolved blockers, dependency impact and a
+        clearly-labelled throughput forecast.
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: The Jira project key to assess.
+        fixVersion:
+          title: Fix version
+          type: string
+          required: false
+          description: Optional exact fix version name. Omit to assess the whole project.
+        targetDate:
+          title: Target date
+          type: string
+          required: false
+          description: Optional target release date in YYYY-MM-DD format.
+  rovo:agent:
+    - key: contextflow-analyst
+      name: ContextFlow Analyst
+      description: Explains why delivery is at risk using Jira and Confluence evidence.
+      icon: resource:cf-assets;contextflow-agent.svg
+      prompt: resource:cf-prompts;rovo-agent-prompt.md
+      conversationStarters:
+        - Which project blockers need attention?
+        - Is the next release at risk?
+        - What documentation relates to our SSO decision?
+      actions:
+        - cf-project-snapshot
+        - cf-search-documents
+        - cf-release-risk
+  function:
+    # Handler paths are relative to /src (without the src/ prefix), so the
+    # entry point lives at src/backend/index.js.
+    - key: resolver
+      handler: backend/index.handler
+    - key: rovoProjectSnapshot
+      handler: backend/index.rovoProjectSnapshot
+    - key: rovoSearchDocuments
+      handler: backend/index.rovoSearchDocuments
+    - key: rovoReleaseRisk
+      handler: backend/index.rovoReleaseRisk
+resources:
+  - key: main
+    path: static/contextflow/build
+  - key: cf-assets
+    path: static/contextflow/assets
+  - key: cf-prompts
+    path: prompts
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+    architecture: x86_64
+  compatibility:
+    jira:
+      required: true
+    confluence:
+      required: false
+  id: ari:cloud:ecosystem::app/0782ac2a-5337-4d5f-9592-17d4c38e6deb
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+    - search:confluence
+    - storage:app
+  content:
+    styles:
+      - unsafe-inline
