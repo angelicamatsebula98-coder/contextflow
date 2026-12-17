@@ -1,7 +1,7 @@
-# ContextFlow privacy policy
+﻿# ContextFlow privacy policy
 
-**Effective date:** [[EFFECTIVE_DATE]]
-**Last updated:** [[EFFECTIVE_DATE]]
+**Effective date:** 17 December 2026
+**Last updated:** 17 December 2026
 
 ContextFlow is an independent competition entry for Atlassian Codegeist 2026. It is **not** an Atlassian product and is not affiliated with Atlassian beyond using the Forge platform.
 
@@ -129,7 +129,7 @@ If the data handling changes, this policy will be updated and the effective date
 For privacy questions, support, or deletion requests:
 
 - **Support page:** [[SUPPORT_URL]]
-- **Email:** [[SUPPORT_EMAIL]]
-- **Repository / issue tracker:** [[REPOSITORY_URL]]
+- **Email:** nothandomatsebulat@gmail.com
+- **Repository / issue tracker:** https://github.com/angelicamatsebula98-coder/contextflow
 
 If you are a site administrator, you can also uninstall ContextFlow from your Atlassian site, which stops the app's access.
