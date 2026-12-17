@@ -17,8 +17,8 @@ Copy-paste starting points for the Codegeist 2026 Devpost form. Replace every `[
 | Demo video | `[[YOUTUBE_URL]]` |
 | Source code | `https://github.com/angelicamatsebula98-coder/contextflow` |
 | Judge guide | `https://angelicamatsebula98-coder.github.io/contextflow/judge.html` |
-| Privacy policy | `[[PRIVACY_URL]]` |
-| Support | `[[SUPPORT_URL]]` |
+| Privacy policy | `https://angelicamatsebula98-coder.github.io/contextflow/privacy.html` |
+| Support | `https://angelicamatsebula98-coder.github.io/contextflow/support.html` |
 
 ## Elevator pitch (short description)
 
@@ -113,7 +113,7 @@ ESLint
 | Watch the demo | `[[YOUTUBE_URL]]` |
 | Judge guide | `https://angelicamatsebula98-coder.github.io/contextflow/judge.html` |
 | Source code | `https://github.com/angelicamatsebula98-coder/contextflow` |
-| Privacy policy | `[[PRIVACY_URL]]` |
+| Privacy policy | `https://angelicamatsebula98-coder.github.io/contextflow/privacy.html` |
 
 ## How the technology requirement is met
 
@@ -140,7 +140,7 @@ ESLint
 >
 > The actions call the same backend services as the dashboard and use `api.asUser()`. The prompt forbids invented issue keys, people, dates and page titles, and tells the agent to label estimates and surface missing data. The agent is read-only: there is no create, edit or transition action.
 >
-> **Evidence:** `[[ROVO_VIDEO_TIMESTAMP]]`, `[[FORGE_LOG_EVIDENCE]]`.
+> **Evidence:** `Live Rovo Chat test on 17 Dec 2026, recorded in the demo video`, `the agent answer cites CLSD-6, CLSD-5 and CLSD-3 from the installed app`.
 
 If the agent was not tested, do **not** select the bonus. Replace this section with:
 

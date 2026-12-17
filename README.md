@@ -4,7 +4,7 @@
 
 ContextFlow is a Forge app built for **Atlassian Codegeist 2026 / Apps for Software Teams**. It turns the issues a team already tracks in Jira and the decisions buried in Confluence into one focused answer: _what is blocked, what does it affect, what does the documentation say, and is the release actually ready?_
 
-> **Honest status:** the app is implemented, linted, unit-tested, built, manually exercised in a local browser preview, registered, deployed to production, and installed on a demo Jira + Confluence site. Live UI verification is still in progress; no Rovo agent conversation has been tested. See [Verification status](#verification-status).
+> **Honest status (17 Dec 2026):** the app is implemented, lint-clean, tested (40/40), built, deployed to production v2.9.0, installed on Jira + Confluence, and verified on a real Jira project. Confluence search, pinning, all seven tabs, and a grounded Rovo Chat answer were tested with signed-in data. The public site and sharing link are live. Demo video and Devpost submission are still outstanding. See [Verification status](#verification-status).
 
 ---
 
@@ -28,7 +28,7 @@ ContextFlow joins those sources **without inventing data**:
 | **Release risk** | Combines overdue work, blockers, dependency exposure, ownership gaps, and scope pressure. Adds a 28-day throughput forecast with a three-point range and an explicit "not a commitment" note. |
 | **Smart reports** | Generates Markdown reports for health, blockers, release, and team views. Reports carry scope, source, limitations, and the estimate disclaimer. |
 | **Grounded assistant** | A deterministic, rule-based in-app assistant over the computed snapshot. It cites issue keys and page titles, distinguishes facts from estimates, and declines when data is missing. It is **not** an LLM. |
-| **Rovo integration** | Declares a `rovo:agent` plus three `action` modules that call the same live analysis services. The agent prompt forbids invented issue keys, people, dates, and page titles. Not live-tested. |
+| **Rovo integration** | Declares a `rovo:agent` plus three `action` modules that call the same live analysis services. The agent prompt forbids invented issue keys, people, dates, and page titles. Live-tested in Rovo Chat on 17 Dec 2026. |
 | **Demo mode** | A fixed, synthetic 35-issue / 10-page workspace, labelled everywhere it appears. Read-only: pinning is disabled because nothing is stored. |
 
 ## Screens
@@ -144,7 +144,7 @@ scripts/make-zip.ps1         reproducible submission archive
 
 ## Verification status
 
-Checked on **13 December 2026** on Windows with Node 26:
+Local checks first run on **13 December 2026** and re-run on **17 December 2026** on Windows with Node 26; live checks completed on **17 December 2026**:
 
 | Check | Result |
 | --- | --- |
@@ -155,10 +155,10 @@ Checked on **13 December 2026** on Windows with Node 26:
 | `forge settings set usage-analytics false` | Pass |
 | `forge register` | Pass on 12 Dec 2026; app id `ari:cloud:ecosystem::app/0782ac2a-5337-4d5f-9592-17d4c38e6deb` |
 | `forge lint` (full) | Pass, no issues. The CSP style value was corrected to `unsafe-inline`. |
-| `forge deploy -e production` | Success on 12 Dec 2026 (v2); redeployed 15 Dec 2026 as v2.7.0 after fixing resolver import interop and JSM project context |
+| `forge deploy -e production` | Success on 12 Dec 2026 (v2); redeployed 15 Dec as v2.7.0, 17 Dec as v2.8.0 (Confluence search fix) and v2.9.0 (updated verification wording) |
 | `forge install` | Installed on Jira and Confluence at `one-atlas-ozmc.atlassian.net`, production, up to date. |
-| Live Jira / Confluence API calls | Live UI verification in progress. Current deployed build has not yet been confirmed by a signed-in page refresh. |
-| Live Rovo agent conversation | **Not tested.** |
+| Live Jira / Confluence API calls | Verified on 17 Dec 2026: all seven tabs loaded real `CLSD` data; Confluence search returned 12 real pages; pin to `CLSD-1` persisted. |
+| Live Rovo agent conversation | Verified on 17 Dec 2026: ContextFlow Analyst answered with real issue keys (`CLSD-6`, `CLSD-5`, `CLSD-3`) and labelled estimates. |
 | Assistive-technology audit | **Not performed.** Accessibility was designed and code-reviewed, not audited with a screen reader. |
 
 ## Known limitations (short version)
@@ -169,7 +169,7 @@ Checked on **13 December 2026** on Windows with Node 26:
 - Blocker detection needs a Jira signal (status, label, flag, link). A verbal blocker is invisible.
 - Confluence matching is **keyword search**, not semantic search, and returns at most 12 results.
 - The in-app assistant is pattern-based, not generative.
-- Rovo is declared and wired, but not live-tested.
+- Rovo is live-tested, but model behaviour is still probabilistic; the actions remain read-only and grounded.
 
 Full list: [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
