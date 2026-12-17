@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#070b14" />
-    <meta name="description" content="ContextFlow judge guide â€” install, test and verify the Codegeist 2026 entry in about 10 minutes." />
-    <title>Judge guide â€” ContextFlow</title>
+    <meta name="description" content="ContextFlow judge guide — install, test and verify the Codegeist 2026 entry in about 10 minutes." />
+    <title>Judge guide — ContextFlow</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -40,7 +40,7 @@
       </nav>
 
       <section class="hero">
-        <span class="eyebrow">Atlassian Codegeist 2026 Â· Apps for Software Teams</span>
+        <span class="eyebrow">Atlassian Codegeist 2026 · Apps for Software Teams</span>
         <h1>Test ContextFlow in about 10 minutes</h1>
         <p>
           ContextFlow is a <strong>Forge app for Jira project pages</strong> that combines Jira delivery
@@ -53,7 +53,7 @@
           <a class="btn" href="https://github.com/angelicamatsebula98-coder/contextflow">Source code</a>
         </div>
         <p style="margin-top: 14px; font-size: 14px;">
-          <span class="pill">Read-only Â· user-scoped</span>
+          <span class="pill">Read-only · user-scoped</span>
           <span class="pill">No external backend</span>
           <span class="pill pill--warn">Rovo bonus entered only if tested</span>
         </p>
@@ -75,10 +75,10 @@
         <li>
           Approve the scopes:
           <ul>
-            <li><code>read:jira-work</code> â€” projects, issues, fields, versions</li>
-            <li><code>read:jira-user</code> â€” assignee/reporter names</li>
-            <li><code>search:confluence</code> â€” pages visible to you</li>
-            <li><code>storage:app</code> â€” document-to-issue pins</li>
+            <li><code>read:jira-work</code> — projects, issues, fields, versions</li>
+            <li><code>read:jira-user</code> — assignee/reporter names</li>
+            <li><code>search:confluence</code> — pages visible to you</li>
+            <li><code>storage:app</code> — document-to-issue pins</li>
           </ul>
         </li>
       </ol>
@@ -117,11 +117,11 @@
       <h3>B. Blockers (2 minutes)</h3>
       <ul>
         <li>Open <strong>Blockers</strong>.</li>
-        <li>Select a signal. The card shows status, label, flag, or an unresolved â€œis blocked byâ€ link.</li>
+        <li>Select a signal. The card shows status, label, flag, or an unresolved “is blocked by” link.</li>
         <li>Expand <strong>Show all evidence and downstream</strong>.</li>
         <li>Use the severity filter (for example <strong>Critical</strong>) and the owner filter.</li>
       </ul>
-      <p><strong>Expected:</strong> only issues with a Jira signal are listed; done issues are not counted as blocked; downstream is a count of reachable â€œblocksâ€ links, not a guess. If there are no blockers, use Demo â†’ Blockers.</p>
+      <p><strong>Expected:</strong> only issues with a Jira signal are listed; done issues are not counted as blocked; downstream is a count of reachable “blocks” links, not a guess. If there are no blockers, use Demo â†’ Blockers.</p>
 
       <h3>C. Context (2 minutes)</h3>
       <ul>
@@ -139,7 +139,7 @@
         <li>Open <strong>Release</strong>.</li>
         <li>Select a fix version.</li>
         <li>Change the target date.</li>
-        <li>Read the risk factors, top risks, forecast range and <strong>â€œnot a commitmentâ€</strong> note.</li>
+        <li>Read the risk factors, top risks, forecast range and <strong>“not a commitment”</strong> note.</li>
       </ul>
       <p><strong>Expected:</strong> risk and forecast are labelled as estimates; an unknown or empty release does not produce a fake date. If there are no fix versions, use Demo â†’ Release â†’ <code>2.4</code> or <code>2.5</code>.</p>
 
@@ -182,7 +182,7 @@
           <tr><th>Criterion</th><th>What to check</th></tr>
         </thead>
         <tbody>
-          <tr><td>Technological implementation</td><td>Real Forge modules, user-scoped APIs, KVS pins, deterministic analytics, Rovo actions â€” not a static mock</td></tr>
+          <tr><td>Technological implementation</td><td>Real Forge modules, user-scoped APIs, KVS pins, deterministic analytics, Rovo actions — not a static mock</td></tr>
           <tr><td>Design</td><td>All seven views, coherent layout, loading/empty/error states, keyboard focus, reduced motion</td></tr>
           <tr><td>Potential impact</td><td>The blocker â†’ downstream â†’ documentation â†’ release decision journey</td></tr>
           <tr><td>Innovation</td><td>Evidence chains, downstream reachability, document-to-issue pins, verified-vs-estimated contract</td></tr>
@@ -209,7 +209,7 @@
         </thead>
         <tbody>
           <tr><td>App not in Project pages</td><td>Project settings â†’ Apps â†’ Project pages â†’ add ContextFlow</td></tr>
-          <tr><td>Context tab says â€œunavailableâ€</td><td>Install the app on Confluence; confirm you can search at least one space</td></tr>
+          <tr><td>Context tab says “unavailable”</td><td>Install the app on Confluence; confirm you can search at least one space</td></tr>
           <tr><td>Context search returns nothing</td><td>Use fewer, exact words; try <code>SSO</code>, <code>runbook</code>, <code>release checklist</code></td></tr>
           <tr><td>No live data</td><td>Switch to <strong>Demo</strong>; or use a project with more than a few issues</td></tr>
           <tr><td>Rovo agent missing</td><td>Confirm Rovo is enabled; reinstall the app; Chat â†’ Browse Agents â†’ Enable</td></tr>
