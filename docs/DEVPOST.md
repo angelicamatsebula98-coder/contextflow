@@ -125,10 +125,10 @@ ESLint
 
 > 1. Open the installation link and install ContextFlow on **Jira**.
 > 2. Open the same link again and install it on **Confluence**. Live context search needs both.
-> 3. Open a Jira project â†’ **Project pages** â†’ **ContextFlow**.
+> 3. Open a Jira project → **Project pages** → **ContextFlow**.
 > 4. If the project has little data, use the **Demo** switch; it is labelled synthetic.
-> 5. Test Overview â†’ Blockers â†’ Context â†’ Release â†’ Reports â†’ Assistant.
-> 6. For the Rovo bonus: **Chat â†’ Browse Agents â†’ ContextFlow Analyst â†’ Enable**, then ask `Is release 2.4 at risk?`
+> 5. Test Overview → Blockers → Context → Release → Reports → Assistant.
+> 6. For the Rovo bonus: **Chat → Browse Agents → ContextFlow Analyst → Enable**, then ask `Is release 2.4 at risk?`
 >
 > Full guide: `https://angelicamatsebula98-coder.github.io/contextflow/judge.html`
 

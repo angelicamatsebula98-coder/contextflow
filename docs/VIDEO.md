@@ -57,7 +57,7 @@ Use the **Demo** switch only for a short fallback if live data is unavailable. T
 
 ### 0:20–0:40 — Entry point
 
-**Screen:** Open a Jira project â†’ **Project pages** â†’ **ContextFlow**. Point to the project key, **Live** badge, and health estimate.
+**Screen:** Open a Jira project → **Project pages** → **ContextFlow**. Point to the project key, **Live** badge, and health estimate.
 
 **Narration:**
 > "ContextFlow is a Forge app on the Jira project page. It reads the project as the signed-in user, so it never shows more than that person can already see."
@@ -80,7 +80,7 @@ Use the **Demo** switch only for a short fallback if live data is unavailable. T
 **Narration:**
 > "A blocker is not a red badge. It is evidence: a blocked status, a blocker label, a flag, or an unresolved 'is blocked by' link. ContextFlow shows the evidence and then walks the 'blocks' links to count what is downstream. A done issue is never treated as blocked, even if it still has an old link."
 
-**On-screen text:** `Evidence chain â†’ downstream reachability`
+**On-screen text:** `Evidence chain → downstream reachability`
 
 ### 2:15–3:00 — Context
 
@@ -113,7 +113,7 @@ Use the **Demo** switch only for a short fallback if live data is unavailable. T
 
 **Option A — Rovo tested (use this):**
 
-**Screen:** Open Rovo Chat â†’ **ContextFlow Analyst**. Ask `Is release 2.4 at risk?` Show the answer with real issue keys and estimate labels. Cut back to the architecture line.
+**Screen:** Open Rovo Chat → **ContextFlow Analyst**. Ask `Is release 2.4 at risk?` Show the answer with real issue keys and estimate labels. Cut back to the architecture line.
 
 **Narration:**
 > "The same services are exposed to a Rovo agent through three Forge actions: project snapshot, documentation search, and release risk. The agent answers from the same evidence, under the same permissions. No external backend, no external LLM, no write scopes. ContextFlow: build with context, ship with confidence."
