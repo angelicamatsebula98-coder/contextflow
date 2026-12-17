@@ -1,0 +1,240 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="description" content="ContextFlow privacy policy â€” what the app reads, what it stores, and what it does not do." />
+    <title>Privacy policy â€” ContextFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="ContextFlow">
+            <defs>
+              <linearGradient id="g" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#22d3ee" />
+                <stop offset="0.55" stop-color="#60a5fa" />
+                <stop offset="1" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+            <path d="M11 34h9l5-15 8 30 5-15h15" fill="none" stroke="url(#g)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="48" cy="34" r="3.4" fill="#22d3ee" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand">Context<span>Flow</span></div>
+          <div class="tag">Evidence-based project intelligence for Jira and Confluence</div>
+        </div>
+      </header>
+
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="judge.html">Judge guide</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow">Privacy policy</span>
+        <h1>What ContextFlow reads and stores</h1>
+        <p>
+          ContextFlow is an independent competition entry for Atlassian Codegeist 2026. It is not an
+          Atlassian product. This policy explains what the app accesses, what it stores, and what it
+          does not do.
+        </p>
+        <p>
+          <strong>Effective date:</strong> 17 December 2026<br />
+          <strong>Last updated:</strong> 17 December 2026
+        </p>
+      </section>
+
+      <div class="note">
+        <p>
+          This is a product privacy notice, not legal advice. It describes the competition
+          build of ContextFlow as submitted to Atlassian Codegeist 2026.
+        </p>
+      </div>
+
+      <h2>1. What ContextFlow is</h2>
+      <p>
+        ContextFlow is a Forge app that appears as a Jira project page. It reads Jira work items and
+        searches Confluence pages that the signed-in user is allowed to see. It turns that data into
+        project health, blocker, context, release-risk and report views.
+      </p>
+
+      <h2>2. Data ContextFlow accesses</h2>
+      <p>When you open ContextFlow, the app reads the following <strong>as you</strong>, using Atlassian's <code>api.asUser()</code>:</p>
+      <table>
+        <thead>
+          <tr><th>Source</th><th>Data</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jira</td>
+            <td>Projects, issues, statuses, priorities, assignees/reporters (display name and account id), due dates, labels, components, fix versions, sprint fields, story points, issue links</td>
+            <td>Build the project snapshot, blocker evidence and release risk</td>
+          </tr>
+          <tr>
+            <td>Confluence</td>
+            <td>Search results: page id, title, space, excerpt, URL, last-updated timestamp</td>
+            <td>Show context results for a search</td>
+          </tr>
+          <tr>
+            <td>Forge context</td>
+            <td>Account id, cloud id, site URL, project key/id</td>
+            <td>Authorize the request and scope data to the current site/project</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>ContextFlow does <strong>not</strong> fetch or store:</p>
+      <ul>
+        <li>issue descriptions or comments;</li>
+        <li>Confluence page bodies;</li>
+        <li>attachments, changelogs, worklogs, or development-panel data;</li>
+        <li>user profiles, email addresses, or avatars as a stored profile;</li>
+        <li>analytics, telemetry, or advertising identifiers.</li>
+      </ul>
+
+      <h2>3. How data is used</h2>
+      <p>
+        Data is used only to render the app for the current request. Jira data is combined into counts,
+        blocker signals, health factors, release risk and a forecast. Confluence search results are
+        displayed and may be pinned to a Jira issue. Reports are generated in the browser/Forge function
+        and returned to the user.
+      </p>
+      <p>
+        No data is sent to an external service. ContextFlow has no external backend, no external AI
+        model, and no third-party analytics.
+      </p>
+
+      <h2>4. What ContextFlow stores</h2>
+      <p>
+        ContextFlow stores <strong>document pins</strong> in Atlassian Forge KVS. A pin records that a
+        Confluence page is relevant to a Jira issue.
+      </p>
+      <p>Stored fields:</p>
+      <ul>
+        <li>Jira issue key (for example <code>ORBIT-131</code>);</li>
+        <li>Confluence page id;</li>
+        <li>page title;</li>
+        <li>space key and space name;</li>
+        <li>a short plain-text excerpt (up to 360 characters);</li>
+        <li>page URL;</li>
+        <li>the time the pin was created.</li>
+      </ul>
+      <p>Storage key:</p>
+      <pre><code>cf.pins.&lt;cloudId&gt;.&lt;PROJECT_KEY&gt;</code></pre>
+      <p>
+        Pins are <strong>shared by users of the same app installation and project</strong>. They are not
+        per-user. Any user who can open the project page can see the pin metadata. Do not pin restricted
+        content into a broadly visible project.
+      </p>
+      <p>ContextFlow does <strong>not</strong> store:</p>
+      <ul>
+        <li>full page bodies;</li>
+        <li>issue descriptions or comments;</li>
+        <li>user profiles;</li>
+        <li>analytics events;</li>
+        <li>credentials, API tokens, or secrets.</li>
+      </ul>
+
+      <h2>5. Legal basis and permissions</h2>
+      <p>
+        ContextFlow relies on the permissions granted when a site admin installs the app and when a user
+        accesses it. The app requests:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Scope</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>read:jira-work</code></td><td>Read projects, issues, fields, versions and links</td></tr>
+          <tr><td><code>read:jira-user</code></td><td>Resolve assignee/reporter display names</td></tr>
+          <tr><td><code>search:confluence</code></td><td>Search Confluence pages visible to the user</td></tr>
+          <tr><td><code>storage:app</code></td><td>Store document pins in Forge KVS</td></tr>
+        </tbody>
+      </table>
+      <p>
+        There are <strong>no write scopes</strong>. The app cannot create, edit, transition, comment on, or
+        delete Jira issues or Confluence pages. Every Jira and Confluence read uses the signed-in user's
+        permissions. The app cannot see more than that user can see.
+      </p>
+
+      <h2>6. Rovo agent</h2>
+      <p>
+        The manifest declares a Rovo agent (<strong>ContextFlow Analyst</strong>) and three Forge actions.
+        When a user chats with the agent, Atlassian's Rovo service processes the conversation under
+        Atlassian's terms and privacy policy. ContextFlow's actions return the same project and
+        documentation data described above, scoped to the invoking user.
+      </p>
+      <p>
+        ContextFlow does not operate an external LLM and does not send data to a non-Atlassian model.
+      </p>
+
+      <h2>7. Retention and deletion</h2>
+      <ul>
+        <li><strong>Pins</strong> remain in Forge KVS until a user unpins them, the app is uninstalled, or Atlassian's platform retention rules remove them.</li>
+        <li><strong>Reports and snapshots</strong> are generated per request and are not stored by ContextFlow. A downloaded report is stored wherever the user saves it.</li>
+        <li><strong>Jira/Confluence data</strong> remains in Jira/Confluence; ContextFlow does not copy it into a separate database.</li>
+      </ul>
+      <p>
+        To delete pins, use the unpin control in the Context view, or uninstall the app. Uninstalling stops
+        access to the app; Forge app data retention is governed by Atlassian's platform behaviour.
+        ContextFlow does not implement a separate purge job.
+      </p>
+
+      <h2>8. Security</h2>
+      <ul>
+        <li>Read-only Jira and Confluence access.</li>
+        <li>User-scoped requests (<code>api.asUser()</code>), not an admin/app token.</li>
+        <li>No external egress, no third-party scripts, no external fonts or images.</li>
+        <li>No secrets in the frontend or repository.</li>
+        <li>Input validation for project keys, issue keys, search text, target dates and pin payloads.</li>
+        <li>CSP allows inline styles only; no external scripts.</li>
+        <li>Pin URLs must be <code>http(s)</code> and payload sizes are capped.</li>
+      </ul>
+      <p>See the security model in the repository for the full details.</p>
+
+      <h2>9. International transfers</h2>
+      <p>
+        ContextFlow runs on Atlassian Forge. Atlassian's infrastructure and data residency terms govern
+        where the app executes and where Forge KVS data is stored. ContextFlow does not add a separate
+        international transfer.
+      </p>
+
+      <h2>10. Children</h2>
+      <p>
+        ContextFlow is a workplace/project-management tool and is not directed at children. It is not
+        intended for use by anyone below the age of majority.
+      </p>
+
+      <h2>11. Changes</h2>
+      <p>
+        If the data handling changes, this policy will be updated and the effective date changed. A
+        material change should be reflected in the app's About view and the submission.
+      </p>
+
+      <h2>12. Contact</h2>
+      <p>For privacy questions, support, or deletion requests:</p>
+      <ul>
+        <li><strong>Support page:</strong> <a href="support.html">support.html</a></li>
+        <li><strong>Email:</strong> nothandomatsebulat@gmail.com</li>
+        <li><strong>Repository / issue tracker:</strong> https://github.com/angelicamatsebula98-coder/contextflow</li>
+      </ul>
+      <p>
+        If you are a site administrator, you can also uninstall ContextFlow from your Atlassian site,
+        which stops the app's access.
+      </p>
+
+      <footer class="site">
+        ContextFlow is an independent competition entry. Atlassian, Jira, Confluence, Forge and Rovo are
+        trademarks of Atlassian Pty Ltd. This project is not an Atlassian product.
+      </footer>
+    </div>
+  </body>
+</html>

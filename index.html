@@ -1,0 +1,150 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="description" content="ContextFlow â€” evidence-based project intelligence for Jira and Confluence. Codegeist 2026 entry." />
+    <title>ContextFlow â€” Codegeist 2026</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="ContextFlow">
+            <defs>
+              <linearGradient id="g" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#22d3ee" />
+                <stop offset="0.55" stop-color="#60a5fa" />
+                <stop offset="1" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+            <path d="M11 34h9l5-15 8 30 5-15h15" fill="none" stroke="url(#g)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="48" cy="34" r="3.4" fill="#22d3ee" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand">Context<span>Flow</span></div>
+          <div class="tag">Evidence-based project intelligence for Jira and Confluence</div>
+        </div>
+      </header>
+
+      <nav class="site" aria-label="Site">
+        <a href="#what">What it does</a>
+        <a href="#install">Install</a>
+        <a href="#judges">Judge guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow">Atlassian Codegeist 2026 Â· Apps for Software Teams</span>
+        <h1>Stop reconstructing project context from five tabs.</h1>
+        <p>
+          ContextFlow joins the work in Jira with the decisions in Confluence: what is blocked,
+          what it affects downstream, what the documentation says, and how risky the next release
+          really is. Verified facts are separated from transparent estimates. Missing data stays missing.
+        </p>
+        <div class="actions">
+          <a class="btn btn--primary" href="[[INSTALLATION_LINK]]">Install ContextFlow</a>
+          <a class="btn" href="[[YOUTUBE_URL]]">Watch the demo</a>
+          <a class="btn" href="judge.html">Judge guide</a>
+        </div>
+        <p style="margin-top: 14px; font-size: 14px;">
+          <span class="pill">Read-only Â· user-scoped</span>
+          <span class="pill">No external backend</span>
+          <span class="pill pill--warn">Not an Atlassian product</span>
+        </p>
+      </section>
+
+      <h2 id="what">What it does</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Overview</h3>
+          <p>Verified Jira counts plus a weighted health estimate. Every factor shows its weight, inputs and confidence.</p>
+        </article>
+        <article class="card">
+          <h3>Blockers</h3>
+          <p>Evidence chains from status, labels, flags and unresolved links, plus downstream reachability through â€œblocksâ€ links.</p>
+        </article>
+        <article class="card">
+          <h3>Context</h3>
+          <p>Search Confluence under your permissions and pin a page to a Jira issue as shared evidence.</p>
+        </article>
+        <article class="card">
+          <h3>Release</h3>
+          <p>Per-version risk, a 28-day throughput forecast range, top risks and recommended actions. Not a commitment.</p>
+        </article>
+        <article class="card">
+          <h3>Reports</h3>
+          <p>Markdown reports for health, blockers and delays, release readiness and team updates â€” with scope and caveats.</p>
+        </article>
+        <article class="card">
+          <h3>Assistant + Rovo</h3>
+          <p>A deterministic in-app assistant with citations, and a declared Rovo agent with three grounded actions.</p>
+        </article>
+      </div>
+
+      <h2 id="install">Install and test</h2>
+      <p>
+        You need an Atlassian site with <strong>Jira</strong>, <strong>Confluence</strong> and, for the
+        bonus path, <strong>Rovo</strong>. Codegeist judge demo sites include all three.
+      </p>
+      <ol>
+        <li>Open the installation link and install ContextFlow on <strong>Jira</strong>.</li>
+        <li>Open the same link again and install it on <strong>Confluence</strong>. Live context search needs both.</li>
+        <li>Open a Jira project â†’ <strong>Project pages</strong> â†’ <strong>ContextFlow</strong>.</li>
+        <li>If the project has little data, use the <strong>Demo</strong> switch. It is labelled synthetic.</li>
+        <li>For Rovo: <strong>Chat â†’ Browse Agents â†’ ContextFlow Analyst â†’ Enable</strong>.</li>
+      </ol>
+      <div class="note">
+        <p>
+          <strong>Honest status:</strong> this page is part of the competition submission. The install
+          link and video placeholders must be replaced after the production deployment and recording.
+          Do not treat a placeholder as a working link.
+        </p>
+      </div>
+
+      <h2 id="judges">What judges can check</h2>
+      <table>
+        <thead>
+          <tr><th>View</th><th>What to look for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Overview</td><td>Counts match JQL; health is labelled an estimate; factors show inputs.</td></tr>
+          <tr><td>Blockers</td><td>Evidence is visible; done issues are not counted as blocked; downstream is real.</td></tr>
+          <tr><td>Context</td><td>Confluence results are real and permission-safe; pins persist after reload.</td></tr>
+          <tr><td>Release</td><td>Risk and forecast are estimates; a missing forecast is stated, not invented.</td></tr>
+          <tr><td>Reports</td><td>Source, scope, limitations and estimate disclaimer are present.</td></tr>
+          <tr><td>Assistant</td><td>Answers cite issue keys/page titles; missing data is stated.</td></tr>
+          <tr><td>Rovo</td><td>Agent calls the matching action and answers with real evidence.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Technology</h2>
+      <p>
+        Built on <strong>Atlassian Forge</strong> with a Jira project-page Custom UI, a resolver backend,
+        Jira REST v3, Confluence REST v1 search, Forge KVS, and a Rovo agent with three actions.
+        Every Jira and Confluence read uses <code>api.asUser()</code>. There are no write scopes,
+        no external services and no external LLM.
+      </p>
+
+      <h2>Links</h2>
+      <ul>
+        <li><a href="[[INSTALLATION_LINK]]">Installation link</a></li>
+        <li><a href="[[YOUTUBE_URL]]">Demo video</a></li>
+        <li><a href="judge.html">Judge guide</a></li>
+        <li><a href="https://github.com/angelicamatsebula98-coder/contextflow">Source code</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+
+      <footer class="site">
+        ContextFlow is an independent competition entry. Atlassian, Jira, Confluence, Forge and Rovo are
+        trademarks of Atlassian Pty Ltd. This project is not an Atlassian product.
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,231 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#070b14" />
+    <meta name="description" content="ContextFlow judge guide â€” install, test and verify the Codegeist 2026 entry in about 10 minutes." />
+    <title>Judge guide â€” ContextFlow</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="site">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34" role="img" aria-label="ContextFlow">
+            <defs>
+              <linearGradient id="g" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="#22d3ee" />
+                <stop offset="0.55" stop-color="#60a5fa" />
+                <stop offset="1" stop-color="#8b5cf6" />
+              </linearGradient>
+            </defs>
+            <path d="M11 34h9l5-15 8 30 5-15h15" fill="none" stroke="url(#g)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="48" cy="34" r="3.4" fill="#22d3ee" />
+          </svg>
+        </span>
+        <div>
+          <div class="brand">Context<span>Flow</span></div>
+          <div class="tag">Evidence-based project intelligence for Jira and Confluence</div>
+        </div>
+      </header>
+
+      <nav class="site" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="judge.html" aria-current="page">Judge guide</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+
+      <section class="hero">
+        <span class="eyebrow">Atlassian Codegeist 2026 Â· Apps for Software Teams</span>
+        <h1>Test ContextFlow in about 10 minutes</h1>
+        <p>
+          ContextFlow is a <strong>Forge app for Jira project pages</strong> that combines Jira delivery
+          data with Confluence documentation. It shows what is blocked, what it affects downstream, what
+          the documentation says, and how risky the next release is.
+        </p>
+        <div class="actions">
+          <a class="btn btn--primary" href="[[INSTALLATION_LINK]]">Install ContextFlow</a>
+          <a class="btn" href="[[YOUTUBE_URL]]">Watch the demo</a>
+          <a class="btn" href="https://github.com/angelicamatsebula98-coder/contextflow">Source code</a>
+        </div>
+        <p style="margin-top: 14px; font-size: 14px;">
+          <span class="pill">Read-only Â· user-scoped</span>
+          <span class="pill">No external backend</span>
+          <span class="pill pill--warn">Rovo bonus entered only if tested</span>
+        </p>
+      </section>
+
+      <div class="note">
+        <p>
+          The Best Rovo Agents bonus is only claimed if a live agent conversation with
+          ContextFlow Analyst was actually recorded. Otherwise the app stands on its own.
+        </p>
+      </div>
+
+      <h2>1. Install</h2>
+      <p>You need an Atlassian site with <strong>Jira, Confluence and Rovo</strong>. Codegeist judge demo sites include all three.</p>
+      <ol>
+        <li>Open the installation link and choose your site.</li>
+        <li>Install on <strong>Jira</strong>.</li>
+        <li>Open the same link again and install on <strong>Confluence</strong>. Live context search needs both.</li>
+        <li>
+          Approve the scopes:
+          <ul>
+            <li><code>read:jira-work</code> â€” projects, issues, fields, versions</li>
+            <li><code>read:jira-user</code> â€” assignee/reporter names</li>
+            <li><code>search:confluence</code> â€” pages visible to you</li>
+            <li><code>storage:app</code> â€” document-to-issue pins</li>
+          </ul>
+        </li>
+      </ol>
+      <p>No write scopes are requested. ContextFlow cannot change Jira or Confluence content.</p>
+
+      <h2>2. Open the app</h2>
+      <ol>
+        <li>Open any Jira project.</li>
+        <li>Go to <strong>Project pages</strong> in the project sidebar.</li>
+        <li>Select <strong>ContextFlow</strong>.</li>
+        <li>If it is not listed: <strong>Project settings â†’ Apps â†’ Project pages â†’ add ContextFlow</strong>.</li>
+      </ol>
+      <p>The header shows the project key, a health estimate, and a <strong>Live / Demo</strong> switch.</p>
+
+      <h2>3. If your project has little or no data</h2>
+      <p>
+        Use the <strong>Demo</strong> switch. It loads a synthetic 35-issue, 10-page workspace, labelled as
+        demo on every screen. Demo mode is read-only; pinning is disabled because nothing is stored.
+      </p>
+      <p>
+        You can still test every view, report, search and assistant answer in demo mode. The live path is
+        the same code with real API calls.
+      </p>
+
+      <h2>4. A 10-minute test path</h2>
+
+      <h3>A. Overview (1 minute)</h3>
+      <ul>
+        <li>Confirm the header shows <strong>Live</strong> for your project.</li>
+        <li>Compare issue counts with JQL: <code>project = YOUR_KEY AND (statusCategory != Done OR resolved &gt;= -90d)</code>.</li>
+        <li>Open the health factor breakdown; each factor shows its weight and inputs.</li>
+        <li>Note which numbers are marked <strong>Verified</strong> and which are <strong>Estimate</strong>.</li>
+      </ul>
+      <p><strong>Expected:</strong> counts match the JQL scope; health is labelled as an estimate; no invented values.</p>
+
+      <h3>B. Blockers (2 minutes)</h3>
+      <ul>
+        <li>Open <strong>Blockers</strong>.</li>
+        <li>Select a signal. The card shows status, label, flag, or an unresolved â€œis blocked byâ€ link.</li>
+        <li>Expand <strong>Show all evidence and downstream</strong>.</li>
+        <li>Use the severity filter (for example <strong>Critical</strong>) and the owner filter.</li>
+      </ul>
+      <p><strong>Expected:</strong> only issues with a Jira signal are listed; done issues are not counted as blocked; downstream is a count of reachable â€œblocksâ€ links, not a guess. If there are no blockers, use Demo â†’ Blockers.</p>
+
+      <h3>C. Context (2 minutes)</h3>
+      <ul>
+        <li>Open <strong>Context</strong>.</li>
+        <li>Search for a phrase in your Confluence, for example <code>SSO</code>, <code>release checklist</code>, <code>runbook</code>, or <code>billing</code>.</li>
+        <li>Open a result; confirm title, space, excerpt and URL are real.</li>
+        <li>Select a Jira issue and press <strong>Pin</strong>.</li>
+        <li>Reload the page. The pin should still be attached.</li>
+        <li>Press <strong>Unpin</strong> and reload. It should disappear.</li>
+      </ul>
+      <p><strong>Expected:</strong> keyword search under your permissions; restricted pages stay hidden; only title/space/excerpt/URL are stored, never the page body. In Demo mode, search returns synthetic pages and pinning is disabled.</p>
+
+      <h3>D. Release (2 minutes)</h3>
+      <ul>
+        <li>Open <strong>Release</strong>.</li>
+        <li>Select a fix version.</li>
+        <li>Change the target date.</li>
+        <li>Read the risk factors, top risks, forecast range and <strong>â€œnot a commitmentâ€</strong> note.</li>
+      </ul>
+      <p><strong>Expected:</strong> risk and forecast are labelled as estimates; an unknown or empty release does not produce a fake date. If there are no fix versions, use Demo â†’ Release â†’ <code>2.4</code> or <code>2.5</code>.</p>
+
+      <h3>E. Reports (1 minute)</h3>
+      <ul>
+        <li>Open <strong>Reports</strong>.</li>
+        <li>Click any report card: Health, Blocker &amp; delay, Release readiness, or Team update.</li>
+        <li>The report generates immediately; the preview scrolls into view.</li>
+        <li>Use <strong>Generate report</strong> to regenerate, <strong>Copy</strong>, or <strong>Download .md</strong>.</li>
+      </ul>
+      <p><strong>Expected:</strong> the report carries source, scope, demo/live label, limitations and the estimate disclaimer.</p>
+
+      <h3>F. Assistant (1 minute)</h3>
+      <ul>
+        <li>Open <strong>Assistant</strong>.</li>
+        <li>Ask: <code>What is blocked?</code></li>
+        <li>Ask: <code>Is the next release at risk?</code></li>
+        <li>Ask: <code>What does the documentation say about SSO?</code></li>
+      </ul>
+      <p><strong>Expected:</strong> issue keys and page titles come from the data; estimates are labelled; missing data is stated, not invented. The in-app assistant is deterministic and rule-based, <strong>not</strong> an LLM.</p>
+
+      <h3>G. Rovo agent (2 minutes, bonus)</h3>
+      <ol>
+        <li>Open <strong>Rovo Chat</strong>.</li>
+        <li>Open the agent selector â†’ <strong>Browse Agents</strong>.</li>
+        <li>Find <strong>ContextFlow Analyst</strong> and select <strong>Enable</strong>.</li>
+        <li>Ask:
+          <ul>
+            <li><code>Which project blockers need attention?</code></li>
+            <li><code>Is release 2.4 at risk?</code></li>
+            <li><code>What documentation relates to our SSO decision?</code></li>
+          </ul>
+        </li>
+      </ol>
+      <p><strong>Expected:</strong> the agent calls the matching ContextFlow action (<code>cf-project-snapshot</code>, <code>cf-release-risk</code>, or <code>cf-search-documents</code>) and answers with real issue keys, page titles and estimate labels. If the agent is not available on your site, the rest of the app still works; the agent is the bonus path.</p>
+
+      <h2>5. What to look for</h2>
+      <table>
+        <thead>
+          <tr><th>Criterion</th><th>What to check</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Technological implementation</td><td>Real Forge modules, user-scoped APIs, KVS pins, deterministic analytics, Rovo actions â€” not a static mock</td></tr>
+          <tr><td>Design</td><td>All seven views, coherent layout, loading/empty/error states, keyboard focus, reduced motion</td></tr>
+          <tr><td>Potential impact</td><td>The blocker â†’ downstream â†’ documentation â†’ release decision journey</td></tr>
+          <tr><td>Innovation</td><td>Evidence chains, downstream reachability, document-to-issue pins, verified-vs-estimated contract</td></tr>
+          <tr><td>Presentation</td><td>The video journey matches what you can do in the app</td></tr>
+        </tbody>
+      </table>
+
+      <h2>6. Known limitations</h2>
+      <ul>
+        <li><strong>300-issue cap</strong> per snapshot; the UI warns when the cap is reached.</li>
+        <li><strong>Scope</strong> is open work plus work resolved in the last 90 days, not lifetime history.</li>
+        <li><strong>Blocker detection</strong> needs a Jira signal. A verbal blocker is invisible.</li>
+        <li><strong>Confluence search</strong> is keyword/CQL, not semantic. It returns at most 12 results.</li>
+        <li><strong>Health, risk and forecast</strong> are heuristics, not Atlassian measures or predictions.</li>
+        <li><strong>In-app assistant</strong> is rule-based, not generative.</li>
+        <li><strong>Rovo</strong> is declared and wired; if it does not appear on your site, the app still works.</li>
+        <li><strong>Pins are shared per installation/project</strong>, not per user. Do not pin restricted content into a broadly visible project.</li>
+      </ul>
+
+      <h2>7. Troubleshooting</h2>
+      <table>
+        <thead>
+          <tr><th>Symptom</th><th>Try</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>App not in Project pages</td><td>Project settings â†’ Apps â†’ Project pages â†’ add ContextFlow</td></tr>
+          <tr><td>Context tab says â€œunavailableâ€</td><td>Install the app on Confluence; confirm you can search at least one space</td></tr>
+          <tr><td>Context search returns nothing</td><td>Use fewer, exact words; try <code>SSO</code>, <code>runbook</code>, <code>release checklist</code></td></tr>
+          <tr><td>No live data</td><td>Switch to <strong>Demo</strong>; or use a project with more than a few issues</td></tr>
+          <tr><td>Rovo agent missing</td><td>Confirm Rovo is enabled; reinstall the app; Chat â†’ Browse Agents â†’ Enable</td></tr>
+          <tr><td>Blank page after install</td><td>Tell the submission contact; include the browser console error</td></tr>
+        </tbody>
+      </table>
+
+      <h2>8. Contact</h2>
+      <p>
+        Use the <a href="support.html">support page</a> or the support link in the Devpost submission.
+        Please include the project key, the view, and the browser console error if something fails.
+      </p>
+
+      <footer class="site">
+        ContextFlow is an independent competition entry. Atlassian, Jira, Confluence, Forge and Rovo are
+        trademarks of Atlassian Pty Ltd. This project is not an Atlassian product.
+      </footer>
+    </div>
+  </body>
+</html>
