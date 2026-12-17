@@ -89,7 +89,7 @@
         <li>Open any Jira project.</li>
         <li>Go to <strong>Project pages</strong> in the project sidebar.</li>
         <li>Select <strong>ContextFlow</strong>.</li>
-        <li>If it is not listed: <strong>Project settings â†’ Apps â†’ Project pages â†’ add ContextFlow</strong>.</li>
+        <li>If it is not listed: <strong>Project settings → Apps → Project pages → add ContextFlow</strong>.</li>
       </ol>
       <p>The header shows the project key, a health estimate, and a <strong>Live / Demo</strong> switch.</p>
 
@@ -121,7 +121,7 @@
         <li>Expand <strong>Show all evidence and downstream</strong>.</li>
         <li>Use the severity filter (for example <strong>Critical</strong>) and the owner filter.</li>
       </ul>
-      <p><strong>Expected:</strong> only issues with a Jira signal are listed; done issues are not counted as blocked; downstream is a count of reachable “blocks” links, not a guess. If there are no blockers, use Demo â†’ Blockers.</p>
+      <p><strong>Expected:</strong> only issues with a Jira signal are listed; done issues are not counted as blocked; downstream is a count of reachable “blocks” links, not a guess. If there are no blockers, use Demo → Blockers.</p>
 
       <h3>C. Context (2 minutes)</h3>
       <ul>
@@ -141,7 +141,7 @@
         <li>Change the target date.</li>
         <li>Read the risk factors, top risks, forecast range and <strong>“not a commitment”</strong> note.</li>
       </ul>
-      <p><strong>Expected:</strong> risk and forecast are labelled as estimates; an unknown or empty release does not produce a fake date. If there are no fix versions, use Demo â†’ Release â†’ <code>2.4</code> or <code>2.5</code>.</p>
+      <p><strong>Expected:</strong> risk and forecast are labelled as estimates; an unknown or empty release does not produce a fake date. If there are no fix versions, use Demo → Release → <code>2.4</code> or <code>2.5</code>.</p>
 
       <h3>E. Reports (1 minute)</h3>
       <ul>
@@ -164,7 +164,7 @@
       <h3>G. Rovo agent (2 minutes, bonus)</h3>
       <ol>
         <li>Open <strong>Rovo Chat</strong>.</li>
-        <li>Open the agent selector â†’ <strong>Browse Agents</strong>.</li>
+        <li>Open the agent selector → <strong>Browse Agents</strong>.</li>
         <li>Find <strong>ContextFlow Analyst</strong> and select <strong>Enable</strong>.</li>
         <li>Ask:
           <ul>
@@ -184,7 +184,7 @@
         <tbody>
           <tr><td>Technological implementation</td><td>Real Forge modules, user-scoped APIs, KVS pins, deterministic analytics, Rovo actions — not a static mock</td></tr>
           <tr><td>Design</td><td>All seven views, coherent layout, loading/empty/error states, keyboard focus, reduced motion</td></tr>
-          <tr><td>Potential impact</td><td>The blocker â†’ downstream â†’ documentation â†’ release decision journey</td></tr>
+          <tr><td>Potential impact</td><td>The blocker → downstream → documentation → release decision journey</td></tr>
           <tr><td>Innovation</td><td>Evidence chains, downstream reachability, document-to-issue pins, verified-vs-estimated contract</td></tr>
           <tr><td>Presentation</td><td>The video journey matches what you can do in the app</td></tr>
         </tbody>
@@ -208,11 +208,11 @@
           <tr><th>Symptom</th><th>Try</th></tr>
         </thead>
         <tbody>
-          <tr><td>App not in Project pages</td><td>Project settings â†’ Apps â†’ Project pages â†’ add ContextFlow</td></tr>
+          <tr><td>App not in Project pages</td><td>Project settings → Apps → Project pages → add ContextFlow</td></tr>
           <tr><td>Context tab says “unavailable”</td><td>Install the app on Confluence; confirm you can search at least one space</td></tr>
           <tr><td>Context search returns nothing</td><td>Use fewer, exact words; try <code>SSO</code>, <code>runbook</code>, <code>release checklist</code></td></tr>
           <tr><td>No live data</td><td>Switch to <strong>Demo</strong>; or use a project with more than a few issues</td></tr>
-          <tr><td>Rovo agent missing</td><td>Confirm Rovo is enabled; reinstall the app; Chat â†’ Browse Agents â†’ Enable</td></tr>
+          <tr><td>Rovo agent missing</td><td>Confirm Rovo is enabled; reinstall the app; Chat → Browse Agents → Enable</td></tr>
           <tr><td>Blank page after install</td><td>Tell the submission contact; include the browser console error</td></tr>
         </tbody>
       </table>
