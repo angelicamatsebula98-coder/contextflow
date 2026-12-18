@@ -95,7 +95,7 @@ export default function Release({ snapshot, isDemo, projectKey, notify }) {
               <span>{release.open} open</span>
               {release.dueDate ? <span>due {formatDate(release.dueDate)}</span> : null}
             </span>
-          )) : <span className="hint">No fix versions were returned by Jira for this project.</span>}
+          )) : <span className="hint">No fix versions were returned by Jira for this project. {snapshot.meta.source !== 'demo' ? 'Switch to Demo to see a full release-risk example.' : ''}</span>}
         </div>
         {error ? <div className="inline-error" role="alert"><Icon name="alert" size={16} /> {error.message}</div> : null}
       </Panel>
