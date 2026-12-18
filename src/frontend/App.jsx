@@ -270,7 +270,7 @@ export default function App() {
         {isDemo && !isPreview ? (
           <div className="mode-banner mode-banner--demo">
             <Icon name="spark" size={16} />
-            <span><strong>Demo workspace.</strong> All issues, people and documents are synthetic. Switch to <button type="button" className="link-inline" onClick={() => switchMode(false)}>live data</button> to analyse {projectKey || 'your project'}.</span>
+            <span><strong>Demo workspace.</strong> All issues, people and documents are synthetic. Use this to explore Blockers, Release and Reports. Switch to <button type="button" className="link-inline" onClick={() => switchMode(false)}>live data</button> to analyse {projectKey || 'your project'}.</span>
           </div>
         ) : null}
 

@@ -124,7 +124,7 @@ export default function Blockers({ snapshot, onNavigate }) {
             title={snapshot.signals.length ? 'No signals match these filters' : 'No blockers or overdue work detected'}
             message={snapshot.signals.length
               ? 'Clear the text filter or choose a different severity to widen the view.'
-              : 'Every open issue in the visible scope is free of blocker signals and within its due date. This does not guarantee work outside the scope is unblocked.'}
+              : 'Every open issue in the visible scope is free of blocker signals and within its due date. This does not guarantee work outside the scope is unblocked. To see example blocker evidence, switch the app to Demo mode from the top bar.'}
             action={snapshot.signals.length ? (
               <button type="button" className="btn btn--ghost" onClick={() => { setSeverity('all'); setKind('all'); setQuery(''); }}>
                 Clear filters
@@ -139,12 +139,12 @@ export default function Blockers({ snapshot, onNavigate }) {
           <ul className="check-list">
             <li><Icon name="check" size={15} /><div><strong>Blocked status or label.</strong> Status text matches blocked/impeded/waiting, or labels contain blocked, blocker, impediment or external-dependency.</div></li>
             <li><Icon name="check" size={15} /><div><strong>Jira Flagged field.</strong> The issue is flagged as an impediment in Jira.</div></li>
-            <li><Icon name="check" size={15} /><div><strong>Unresolved “blocked by” link.</strong> The linked issue is not in a Done status category.</div></li>
+            <li><Icon name="check" size={15} /><div><strong>Unresolved &ldquo;is blocked by&rdquo; link.</strong> The linked issue is not in a Done status category.</div></li>
             <li><Icon name="check" size={15} /><div><strong>Overdue due date.</strong> The Jira due date is before today and the issue is not done.</div></li>
           </ul>
         </Panel>
         <Panel title="How impact is estimated" subtitle="Transparent severity score">
-          <p className="body-copy">Each signal receives a 0–100 impact score from visible evidence: blocked (+30), overdue (+18), downstream links (+12, +12 for 3+), high priority (+12), flag (+6), active sprint (+10), unassigned (+5), stale (+4). Severity bands are critical ≥65, high ≥40, medium ≥22, otherwise low.</p>
+          <p className="body-copy">Each signal receives a 0-100 impact score from visible evidence: blocked (+30), overdue (+18), downstream links (+12, +12 for 3+), high priority (+12), flag (+6), active sprint (+10), unassigned (+5), stale (+4). Severity bands are critical 65 or more, high 40 or more, medium 22 or more, otherwise low.</p>
           <div className="callout callout--warn">
             <Icon name="spark" size={16} />
             <p>The score is a prioritisation aid, not an Atlassian metric or a prediction of business impact. Downstream traversal is capped at 25 issues to keep the dashboard responsive.</p>

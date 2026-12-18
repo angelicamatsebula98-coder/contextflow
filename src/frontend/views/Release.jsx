@@ -162,7 +162,7 @@ export default function Release({ snapshot, isDemo, projectKey, notify }) {
                   </div>
                   <dl className="fact-grid">
                     <div><dt>Point estimate</dt><dd>{formatDate(risk.forecast.date)}</dd></div>
-                    <div><dt>Range</dt><dd>{formatDate(risk.forecast.range.earliest)} → {formatDate(risk.forecast.range.latest)}</dd></div>
+                    <div><dt>Range</dt><dd>{formatDate(risk.forecast.range.earliest)} to {formatDate(risk.forecast.range.latest)}</dd></div>
                     <div>
                       <dt>Gap vs target</dt>
                       <dd className={risk.forecast.gapDays > 0 ? 'text-danger' : 'text-ok'}>
