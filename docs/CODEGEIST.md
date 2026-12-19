@@ -39,7 +39,7 @@ This page is the single source of truth for what the competition requires, what 
 | --- | --- | --- |
 | Forge app integrating Jira, Confluence, or Rovo | **Built** — `jira:projectPage`, Confluence search, `rovo:agent`, three `action` modules | Nothing in source |
 | New or rebuilt after 27 Oct 2026 | **Assumed** — built for this entry | Disclose any pre-existing code in the Devpost form |
-| Public YouTube demo under 5 minutes | **Not recorded** | Record, upload public, add to Devpost |
+| Public YouTube demo under 5 minutes | **Published** — `https://youtu.be/los0N5-70A0` (4:58) | Paste the link into Devpost |
 | Installation link + judge instructions | **Not produced** | Deploy to production, enable sharing, copy link, publish guide |
 | Category and bonus selection | Drafted | Select in Devpost |
 | Explanation of technology requirement | Drafted below | Paste into Devpost |
@@ -121,7 +121,7 @@ These are ordered. Do not skip ahead.
 
 ### 3. Produce the submission assets
 
-- [ ] **Record a public YouTube demo under 5 minutes** using `docs/VIDEO.md`.
+- [x] **Record a public YouTube demo under 5 minutes** — `https://youtu.be/los0N5-70A0` (4:58).
 - [ ] **Capture 5–7 screenshots** for the Devpost gallery (Overview, Blockers, Context, Release, Reports, Assistant, Rovo).
 - [ ] **Prepare an app icon** (square PNG/JPG, at least 512×512) for the Developer Console and Devpost.
 - [ ] **Write the Devpost text** using `docs/DEVPOST.md`.

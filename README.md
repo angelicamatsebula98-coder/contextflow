@@ -4,7 +4,7 @@
 
 ContextFlow is a Forge app built for **Atlassian Codegeist 2026 / Apps for Software Teams**. It turns the issues a team already tracks in Jira and the decisions buried in Confluence into one focused answer: _what is blocked, what does it affect, what does the documentation say, and is the release actually ready?_
 
-> **Honest status (17 Dec 2026):** the app is implemented, lint-clean, tested (40/40), built, deployed to production v2.9.0, installed on Jira + Confluence, and verified on a real Jira project. Confluence search, pinning, all seven tabs, and a grounded Rovo Chat answer were tested with signed-in data. The public site and sharing link are live. Demo video and Devpost submission are still outstanding. See [Verification status](#verification-status).
+> **Honest status (19 Dec 2026):** the app is implemented, lint-clean, tested (40/40), built, deployed to production v2.9.0, installed on Jira + Confluence, and verified on a real Jira project. Confluence search, pinning, all seven tabs, and a grounded Rovo Chat answer were tested with signed-in data. The public site, sharing link and public demo video are live. The Devpost submission is still outstanding. See [Verification status](#verification-status).
 
 ---
 
@@ -87,9 +87,9 @@ Codegeist judges install from a link, not from this repository. The submission p
 3. Enable **Distribution → Sharing** in the Atlassian Developer Console.
 4. Select **Jira and Confluence**, copy the installation link, and test it in a private window.
 5. Install on both products, then enable the Rovo agent in **Chat → Browse Agents**.
-6. Record a public YouTube demo under five minutes and complete the Devpost form.
+6. Public YouTube demo is live at `https://youtu.be/los0N5-70A0`; complete the Devpost form.
 
-Start with [docs/SUBMISSION.md](docs/SUBMISSION.md) for the prioritized checklist, then [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for the install link, then [docs/CODEGEIST.md](docs/CODEGEIST.md) for the rules and judging map. The judge-facing page is drafted in [docs/site/judge.html](docs/site/judge.html); it is not published yet.
+Start with [docs/SUBMISSION.md](docs/SUBMISSION.md) for the prioritized checklist, then [docs/DISTRIBUTION.md](docs/DISTRIBUTION.md) for the install link, then [docs/CODEGEIST.md](docs/CODEGEIST.md) for the rules and judging map. The judge-facing page is published at `https://angelicamatsebula98-coder.github.io/contextflow/judge.html`.
 
 ## Architecture
 

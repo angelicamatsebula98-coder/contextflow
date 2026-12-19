@@ -199,10 +199,10 @@ This is the path a judge takes. Do not test while signed in as the app owner.
 | Lint / tests / build | ✅ 40/40 tests, clean build |
 | Local UI preview | ✅ |
 | `forge lint` clean | ✅ |
-| Forge deploy / install | ✅ production v2.8.0, installed on Jira + Confluence |
-| Production deployment + sharing link | ⏳ deployed; sharing link pending |
+| Forge deploy / install | ✅ production v2.9.0, installed on Jira + Confluence |
+| Production deployment + sharing link | ✅ deployed; sharing link live |
 | Public privacy/support/judge/terms pages | ✅ live at `angelicamatsebula98-coder.github.io/contextflow/` |
-| Demo video and gallery | ❌ not recorded |
+| Demo video and gallery | ⏳ video live at `https://youtu.be/los0N5-70A0`; Devpost gallery pending |
 | Live Jira API | ✅ real `CLSD` data, all seven tabs |
 | Live Confluence API | ✅ keyword search returned 12 real pages; pin persisted |
 | Live Rovo conversation | ✅ ContextFlow Analyst answered with real issue keys (17 Dec 2026) |

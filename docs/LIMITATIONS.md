@@ -142,10 +142,10 @@ Limitations:
 
 These are not code defects, but they affect how the entry can honestly be presented:
 
-- **No deployment or installation link has been produced.** There is no production deployment, no Developer Console sharing link, and no live Jira/Confluence test yet. Those are entrant deliverables, not repository deliverables.
-- **Public pages are drafted, not published.** `docs/site/` contains privacy, support and judge pages, but they still contain placeholders and have no public HTTPS URLs. The Developer Console sharing form requires both a support URL and a privacy policy URL.
-- **No demo video or gallery screenshots exist yet.** A public YouTube video under five minutes and a Devpost gallery are required for a complete entry.
-- **No Rovo test.** The bonus category requires a working agent; declaring it is not the same as demonstrating it.
+- **Production deployment and sharing link are live.** The app is deployed to production and installed on Jira + Confluence on the demo site; judges use the public install link.
+- **Public pages are published.** The privacy, support and judge pages are live on GitHub Pages with real HTTPS URLs.
+- **Devpost gallery is still required.** A public YouTube video under five minutes is live at `https://youtu.be/los0N5-70A0`; the Devpost gallery still needs the final screenshots.
+- **Rovo was live-tested.** The bonus can be claimed because ContextFlow Analyst answered with real Jira evidence; the final video includes that Rovo screen as a silent section.
 - **No Marketplace listing.** The Marketplace bonus is not pursued in this build.
 - **No MCP or Teamwork Graph integration.** Those bonus categories are out of scope.
 - **Demo data is synthetic.** Judges must be told when they are seeing demo mode.

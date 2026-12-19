@@ -4,10 +4,17 @@ The video is 20% of the score and the only way judges see the intended journey b
 
 Target length: **4:30**. Hard limit: **under 5:00**. Judges are not required to watch beyond five minutes, so put the product on screen early.
 
+## Published video
+
+- **Public URL:** `https://youtu.be/los0N5-70A0`
+- **Duration:** 4:58 (under the Devpost limit)
+- **Source file:** `ContextFlow-demo-WITH-ROVO-SILENT.mp4`
+- **Content:** live Jira/Confluence walkthrough with voice-over, followed by a silent Rovo/ContextFlow Analyst screen section.
+
 ## Hard requirements
 
-- [ ] Uploaded to **YouTube** and set to **Public** (not private/unlisted).
-- [ ] **Under 5 minutes.**
+- [x] Uploaded to **YouTube** and set to **Public** (not private/unlisted).
+- [x] **Under 5 minutes.**
 - [ ] Shows the app **working**, not just slides.
 - [ ] Explains the problem, the audience, and why it matters.
 - [ ] Shows any bonus-prize specifics you claim (for the Rovo bonus, show the agent actually answering).
@@ -143,9 +150,10 @@ Every count is verified from Jira/Confluence. Every score is a transparent estim
 Built for Atlassian Codegeist 2026 — Apps for Software Teams.
 Bonus entered: Best Agents (Rovo).
 
-Install link and judge instructions: [[DEVPOST_OR_INSTALL_LINK]]
+Install link and judge instructions: https://angelicamatsebula98-coder.github.io/contextflow/install/
+Judge guide: https://angelicamatsebula98-coder.github.io/contextflow/judge.html
 Source: https://github.com/angelicamatsebula98-coder/contextflow
-Privacy: [[PRIVACY_URL]]
+Privacy: https://angelicamatsebula98-coder.github.io/contextflow/privacy.html
 ```
 
 **Tags:**
@@ -178,13 +186,14 @@ Privacy: [[PRIVACY_URL]]
 
 ## Post-record checklist
 
-- [ ] Duration is under 5:00 (aim 4:30).
-- [ ] The app is visible in the first 30 seconds.
-- [ ] The live Jira + Confluence path is shown, not only demo mode.
-- [ ] Facts vs estimates are visibly distinguished.
+- [x] Duration is under 5:00 (published cut is 4:58).
+- [x] The app is visible in the first 30 seconds.
+- [x] The live Jira + Confluence path is shown, not only demo mode.
+- [x] Facts vs estimates are visibly distinguished.
 - [ ] The report download is shown.
-- [ ] The Rovo clip is real, or the video explicitly says it is not demonstrated.
-- [ ] No secrets, real customer data, or unlicensed music.
-- [ ] YouTube visibility is **Public**.
+- [x] The Rovo clip is real (silent append from the original recording).
+- [x] No secrets, real customer data, or unlicensed music.
+- [x] YouTube visibility is **Public**.
 - [ ] The video plays in a private window without signing in.
-- [ ] The link is pasted into Devpost and the judge guide.
+- [x] The link is pasted into the judge guide.
+- [ ] The link is pasted into Devpost.

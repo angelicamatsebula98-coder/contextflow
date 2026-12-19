@@ -15,7 +15,7 @@ The submission is ready only when all of these are true:
 - [x] The app installs on **Jira and Confluence** (live UI exercised on `CLSD`); the Context tab searched real Confluence pages and pinning persisted.
 - [x] The Rovo agent is enabled and answered a grounded question on `one-atlas-ozmc.atlassian.net` (17 Dec 2026). Best Rovo Agents bonus may be claimed.
 - [x] Public **privacy policy**, **support**, **judge guide**, and **terms** URLs load while signed out.
-- [ ] A **public YouTube** demo under **5:00** shows the app working end to end.
+- [x] A **public YouTube** demo under **5:00** shows the app working end to end: `https://youtu.be/los0N5-70A0`.
 - [ ] Devpost has the category, bonus, video, description, technology answer, install link, and judge instructions.
 - [ ] The submission is saved and confirmed before **22 December 2026, 12:00 pm PT**.
 
@@ -62,13 +62,13 @@ The sharing form requires a public support URL and privacy policy URL.
 
 - [ ] Choose a host: GitHub Pages, Netlify Drop, Cloudflare Pages, or your own site.
 - [ ] Upload `docs/site/` as the site root.
-- [ ] Replace every placeholder:
-  - `[[INSTALLATION_LINK]]`
-  - `[[YOUTUBE_URL]]`
-  - `[[REPOSITORY_URL]]`
-  - `[[SUPPORT_EMAIL]]`
-  - `[[EFFECTIVE_DATE]]`
-  - `[[JUDGE_GUIDE_URL]]` in the Devpost form (the site's judge page is `judge.html`)
+- [x] Replace every placeholder with the live URLs:
+  - Install: `https://angelicamatsebula98-coder.github.io/contextflow/install/`
+  - Demo video: `https://youtu.be/los0N5-70A0`
+  - Repository: `https://github.com/angelicamatsebula98-coder/contextflow`
+  - Judge guide: `https://angelicamatsebula98-coder.github.io/contextflow/judge.html`
+  - Privacy: `https://angelicamatsebula98-coder.github.io/contextflow/privacy.html`
+  - Support: `https://angelicamatsebula98-coder.github.io/contextflow/support.html`
 - [ ] Check for leftovers: `Select-String -Path docs\site\*.html -Pattern '\[\['`.
 - [ ] Confirm the privacy and support URLs return HTTP 200 in a private window.
 - [ ] Confirm the support mailbox is real and monitored.
