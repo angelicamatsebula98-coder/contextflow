@@ -4,7 +4,7 @@ import { call } from '../api.js';
 import { Badge, Meter, Panel, Skeleton } from '../components/ui.jsx';
 import { formatDate, formatDateTime, riskTone } from '../utils.js';
 
-export default function Release({ snapshot, isDemo, projectKey, notify }) {
+export default function Release({ snapshot, isDemo, projectKey, notify, onSwitchToDemo }) {
   const releases = snapshot.releases || [];
   const [releaseName, setReleaseName] = useState(releases[0]?.name || '');
   const [targetDate, setTargetDate] = useState(releases[0]?.dueDate || '');
@@ -95,7 +95,14 @@ export default function Release({ snapshot, isDemo, projectKey, notify }) {
               <span>{release.open} open</span>
               {release.dueDate ? <span>due {formatDate(release.dueDate)}</span> : null}
             </span>
-          )) : <span className="hint">No fix versions were returned by Jira for this project. {snapshot.meta.source !== 'demo' ? 'Switch to Demo to see a full release-risk example.' : ''}</span>}
+          )) : (
+            <span className="hint">
+              No fix versions were returned by Jira for this project.
+              {snapshot.meta.source !== 'demo' && onSwitchToDemo ? (
+                <> <button type="button" className="link-inline" onClick={onSwitchToDemo}>View demo example</button></>
+              ) : null}
+            </span>
+          )}
         </div>
         {error ? <div className="inline-error" role="alert"><Icon name="alert" size={16} /> {error.message}</div> : null}
       </Panel>

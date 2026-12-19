@@ -7,7 +7,7 @@ import { plural } from '../utils.js';
 const SEVERITIES = ['all', 'critical', 'high', 'medium', 'low'];
 const KINDS = ['all', 'blocked', 'delayed'];
 
-export default function Blockers({ snapshot, onNavigate }) {
+export default function Blockers({ snapshot, onNavigate, isDemo, onSwitchToDemo }) {
   const [severity, setSeverity] = useState('all');
   const [kind, setKind] = useState('all');
   const [query, setQuery] = useState('');
@@ -129,7 +129,11 @@ export default function Blockers({ snapshot, onNavigate }) {
               <button type="button" className="btn btn--ghost" onClick={() => { setSeverity('all'); setKind('all'); setQuery(''); }}>
                 Clear filters
               </button>
-            ) : null}
+            ) : (!isDemo && onSwitchToDemo ? (
+              <button type="button" className="btn btn--ghost" onClick={onSwitchToDemo}>
+                <Icon name="spark" size={16} /> View demo example
+              </button>
+            ) : null)}
           />
         )}
       </Panel>

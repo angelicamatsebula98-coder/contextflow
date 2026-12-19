@@ -300,7 +300,7 @@ export default function App() {
           ) : null}
 
           {snapshot && tab === 'overview' ? <Overview snapshot={snapshot} isDemo={isDemo} onNavigate={setTab} /> : null}
-          {snapshot && tab === 'blockers' ? <Blockers snapshot={snapshot} onNavigate={setTab} /> : null}
+          {snapshot && tab === 'blockers' ? <Blockers snapshot={snapshot} onNavigate={setTab} isDemo={isDemo} onSwitchToDemo={() => switchMode(true)} /> : null}
           {snapshot && tab === 'context' ? (
             <ContextView
               snapshot={snapshot}
@@ -311,7 +311,7 @@ export default function App() {
             />
           ) : null}
           {snapshot && tab === 'release' ? (
-            <Release snapshot={snapshot} isDemo={isDemo} projectKey={isDemo ? 'ORBIT' : projectKey} notify={notify} />
+            <Release snapshot={snapshot} isDemo={isDemo} projectKey={isDemo ? 'ORBIT' : projectKey} notify={notify} onSwitchToDemo={() => switchMode(true)} />
           ) : null}
           {snapshot && tab === 'reports' ? (
             <Reports snapshot={snapshot} isDemo={isDemo} projectKey={isDemo ? 'ORBIT' : projectKey} notify={notify} />
