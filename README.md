@@ -22,7 +22,7 @@ Replace every placeholder in the HTML:
 | Placeholder | Replace with |
 | --- | --- |
 | `[[INSTALLATION_LINK]]` | The installation link from Developer Console → Distribution → Sharing |
-| `[[YOUTUBE_URL]]` | The public YouTube demo URL |
+| Demo video | `https://youtu.be/los0N5-70A0` (already filled) |
 | `[[JUDGE_GUIDE_URL]]` | The public URL of `judge.html` |
 | `[[REPOSITORY_URL]]` | The public repository or issue tracker |
 | `[[SUPPORT_EMAIL]]` | A real, monitored support mailbox |
